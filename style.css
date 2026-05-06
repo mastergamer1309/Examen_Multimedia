@@ -1,0 +1,184 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+header{
+    background-color: #FFFFFF;
+    height: 100px;
+    width: auto;
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main{
+    background-color: #F5F5F5;
+    height: 100vh;
+}
+
+
+
+.logo{
+    width: 260px;
+    height: auto;
+    margin-top: 10px;
+    margin-left: 18px;
+}
+
+
+
+.photos{
+    text-decoration: none;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-right: 55px;
+    color: #666666;
+    transition: 0.3s;
+}
+
+.photos:hover{
+    color: #009999;
+    
+    text-decoration: underline 5px #33CCFF;
+    
+}
+
+.videos{
+    text-decoration: none;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-right: 55px;
+    color: #666666;
+    transition: 0.3s;
+}
+
+.videos:hover{
+    color: #009999;
+    
+    text-decoration: underline 5px #FF6666;
+    
+}
+
+.about{
+    text-decoration: none;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-right: 55px;
+    color: #666666;
+    transition: 0.3s;
+}
+
+.about:hover{
+    color: #009999;
+    
+    text-decoration: underline 5px #33CC66;
+    
+}
+
+.contact{
+    text-decoration: none;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-right: 55px;
+    color: #666666;
+    transition: 0.3s;
+}
+
+.contact:hover{
+    color: #009999;
+    
+    text-decoration: underline 5px #CC66CC;
+    
+}   
+
+.div_fotos{
+    background-color: #FFFFFF;
+    padding-top: 90px;
+}
+
+.lastest_photos{    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 45px;
+    margin-left: 20px;
+    color: #009999;
+
+    
+}
+
+
+
+
+
+
+ul{
+    display: flex;
+    list-style: none;
+    margin-right: 20px;
+    font-size: 30px;
+    flex-direction: row;
+    
+}
+
+.gaviota{
+    width: 2300px;
+    height: auto;
+    
+    
+   
+}
+
+div p{
+    align-content: end;
+}
+
+.contador{
+    font-size: 30px;
+    display: flex;
+    justify-content: end;
+    color: #009999;  
+    margin-right: 20px;
+
+}
+
+
+
+.input{ 
+
+    font-size: 30px;
+    
+}
+
+.fotos{
+    margin-left: 30px;
+    width: auto;
+    height: 300px;
+}
+
+.fecha{
+    justify-content: start;
+    font-size: 30px;
+    margin-left: 25px;
+    margin-top: 25px;
+}
+
+.Vistas{
+    justify-content: end;
+    font-size: 30px;
+    margin-left: 240px;
+    margin-top: 25px;
+}
+
+.div_imagen{
+   
+    display: flex;
+    flex-direction: row;
+    
+}
+
+article{
+    display:flex;
+    flex-direction: column;
+}
+
